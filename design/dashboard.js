@@ -13,13 +13,13 @@
         <button type="button" class="food-brand" data-view="home" aria-label="식단표 편집기 홈">
           <img src="design/brand-logo.webp" alt="교행e">
         </button>
-        <button type="button" class="btn food-toggle" aria-label="메뉴" aria-expanded="false" aria-controls="food-nav">☰</button>
+        <button type="button" class="btn food-toggle" aria-label="메뉴" aria-expanded="false" aria-controls="food-nav"><span aria-hidden="true">☰</span> 메뉴</button>
         <nav id="food-nav" aria-label="주 메뉴">
           <button type="button" data-view="home">홈</button>
           <button type="button" data-view="edit">식단표 작성</button>
           <button type="button" data-view="find">음식 찾기</button>
         </nav>
-        <a class="food-contact" href="${contact}" target="_blank" rel="noopener">문의·건의</a>
+        <a class="food-contact" href="${contact}" target="_blank" rel="noopener">문의·건의 ↗</a>
       </div>
     </header>
     <svg class="food-logo-filter" aria-hidden="true" width="0" height="0"><filter id="food-muted-logo" color-interpolation-filters="sRGB"><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncR type="table" tableValues=".118 .118 .325 .325 .325"/><feFuncG type="table" tableValues=".227 .227 .510 .510 .510"/><feFuncB type="table" tableValues=".373 .373 .706 .706 .706"/></feComponentTransfer></filter></svg>
@@ -27,7 +27,7 @@
       <section class="food-hero">
         <h1>교행e의 식단표 편집기</h1>
         <p>식단을 작성하고 겹치는 음식을 확인한 뒤 엑셀이나 PDF로 저장하세요.</p>
-        <button type="button" class="btn primary" data-view="edit">식단표 작성 시작</button>
+        <div class="food-actions"><button type="button" class="btn primary" data-view="edit">식단표 작성 시작</button><a class="btn food-howto-link" href="#food-guide-title">사용 방법</a></div>
       </section>
       <section aria-labelledby="food-tasks">
         <h2 id="food-tasks">식단표 작업</h2>
@@ -52,16 +52,9 @@
           </ol>
         </section>
       </div>
-      <section aria-labelledby="food-sites">
+      <section aria-labelledby="food-sites" class="gy-sites">
         <h2 id="food-sites">교행e 사이트 바로가기</h2>
-        <ul class="food-sites">
-          <li><a href="https://jeonbuk-gyohaeng.pages.dev/" target="_blank" rel="noopener">전북교행길라잡이</a></li>
-          <li><a href="https://law.lynqook.workers.dev/" target="_blank" rel="noopener">법인회계Master</a></li>
-          <li><a href="https://lynqook-gif.github.io/budget-guide/" target="_blank" rel="noopener">본예산 길라잡이</a></li>
-          <li><a href="https://gyobok-guide.lynqook.workers.dev/" target="_blank" rel="noopener">교복길라잡이</a></li>
-          <li><a href="https://lynqook-gif.github.io/meal-check/" target="_blank" rel="noopener">급식췍</a></li>
-          <li><a href="https://jaemul.lynqook.workers.dev/" target="_blank" rel="noopener">재물콕</a></li>
-        </ul>
+        <div><a href="https://jeonbuk-gyohaeng.pages.dev/" target="_blank" rel="noopener"><img class="site-icon" src="design/shortcuts/portal.svg" width="40" height="40" alt=""><span class="site-copy"><strong>전북교행길라잡이</strong><small>행정 계산기·도구 모음</small></span><span class="site-arrow" aria-hidden="true">↗</span></a><a href="https://law.lynqook.workers.dev/" target="_blank" rel="noopener"><img class="site-icon" src="design/shortcuts/law.svg" width="40" height="40" alt=""><span class="site-copy"><strong>법인회계Master</strong><small>법인 예산·결산·이사회</small></span><span class="site-arrow" aria-hidden="true">↗</span></a><a href="https://lynqook-gif.github.io/budget-guide/" target="_blank" rel="noopener"><img class="site-icon" src="design/shortcuts/budget.svg" width="40" height="40" alt=""><span class="site-copy"><strong>본예산 길라잡이</strong><small>본예산 편성 일정·공문</small></span><span class="site-arrow" aria-hidden="true">↗</span></a><a href="https://gyobok-guide.lynqook.workers.dev/" target="_blank" rel="noopener"><img class="site-icon" src="design/shortcuts/uniform.svg" width="40" height="40" alt=""><span class="site-copy"><strong>교복길라잡이</strong><small>교복 학교주관구매 안내</small></span><span class="site-arrow" aria-hidden="true">↗</span></a><a href="https://lynqook-gif.github.io/meal-check/" target="_blank" rel="noopener"><img class="site-icon" src="design/shortcuts/meal-check.svg" width="40" height="40" alt=""><span class="site-copy"><strong>급식췍</strong><small>급식 체크</small></span><span class="site-arrow" aria-hidden="true">↗</span></a><a href="https://jaemul.lynqook.workers.dev/" target="_blank" rel="noopener"><img class="site-icon" src="design/shortcuts/inventory.svg" width="40" height="40" alt=""><span class="site-copy"><strong>재물콕</strong><small>휴대폰으로 재물조사</small></span><span class="site-arrow" aria-hidden="true">↗</span></a></div>
       </section>
     </main>
   `);
@@ -128,7 +121,6 @@
     <div class="desk-release-body">
       <article><time datetime="2026-11-25">2026. 11. 25.</time><h3>사이트를 새 모습으로 바꿨어요</h3><ul><li>화면을 깔끔하게 정리했어요.</li><li>식단표 종이와 인쇄는 그대로예요.</li><li>예전 화면이 보이면 <b>Ctrl+F5</b>를 눌러 주세요.</li></ul></article>
       <article><time datetime="2026-11-24">2026. 11. 24.</time><h3>바로가기를 교행e 카드로 바꿨어요</h3><ul><li>사이트 바로가기를 교행e 카드로 바꿨어요.</li></ul></article>
-      <article><time datetime="2026-11-24">2026. 11. 24.</time><h3>첫 화면 크리스마스 단장</h3><ul><li>첫 화면을 크리스마스 느낌으로 바꿨어요. 쿠키 굽는 교행e를 만나 보세요.</li><li>교행e 사이트 바로가기를 보기 좋게 정리했어요.</li><li>배너 높이를 줄였어요.</li></ul></article>
       <article><time datetime="2026-11-24">2026. 11. 24.</time><h3>엑셀 올리기 · 되돌리기 · 알레르기 안내</h3><ul><li>엑셀을 올릴 때 지금 식단이 있으면 <b>새 시트로 넣을지</b> 물어봐요. 메뉴 비우기·시트 지우기도 <b>되돌리기</b>가 돼요.</li><li>인쇄 칸에서 용지 아래 <b>알레르기 번호 안내</b>를 넣을 수 있어요(기본 꺼짐). 버튼 이름을 다른 교행e 도구와 같게 맞췄어요.</li><li>엑셀 기능이 인터넷 없이도 돼요. 2028년 설날 날짜를 바로잡았어요.</li></ul></article>
       <article><time datetime="2026-11-16">2026. 11. 16.</time><h3>사이트 바로가기에 급식췍·재물콕 추가</h3><ul><li>교행e 사이트 바로가기에 <b>급식췍</b>(바코드로 급식 체크)과 <b>재물콕</b>(휴대폰으로 재물조사)을 넣었어요.</li><li>바로가기마다 사이트에 맞는 그림을 붙였어요.</li></ul></article>
       <article><time datetime="2026-10-28">2026. 10. 28.</time><h3>첫 화면 배너 · 메뉴 비우기 위치</h3><ul><li>첫 화면 위쪽을 <b>급식실 배너 그림</b>으로 바꿨어요.</li><li><b>메뉴 비우기</b> 버튼을 시트 탭의 <b>+ 새 시트 · 복제</b> 옆으로 옮겼어요. (위쪽 막대 없앰, 두 번 눌러야 비워지는 건 그대로)</li><li>식단표와 입력해 둔 자료는 그대로예요.</li></ul></article>

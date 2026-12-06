@@ -166,3 +166,38 @@
 @media print {
   .food-header,.food-home,.food-logo-filter,.food-releases,.food-preview-hint,body > .credit {display:none!important}
 }
+
+/* 2026-12-06 네 사이트 통일: 문의·건의·메뉴 버튼을 둥근 버튼으로, 휴대폰 메뉴는 문의·건의 앞 */
+.food-header .food-contact{display:inline-flex!important;align-items:center;justify-content:center;gap:6px;box-sizing:border-box;min-height:40px;padding:9px 17px!important;border:1px solid #dde5ee!important;border-radius:100px!important;background:#fff!important;color:#13243a!important;font-size:14px!important;font-weight:700!important;line-height:1.2!important;white-space:nowrap;text-decoration:none!important}
+.food-header .food-contact:hover{box-shadow:0 0 0 3px #e9f2fc}
+@media screen and (max-width:700px){
+  .food-header .food-toggle{order:1!important;display:inline-flex!important;align-items:center;justify-content:center;gap:6px;box-sizing:border-box;min-height:40px;padding:9px 17px!important;border:1px solid #dde5ee!important;border-radius:100px!important;background:#fff!important;color:#13243a!important;font-size:14px!important;font-weight:700!important;line-height:1.2!important;white-space:nowrap;text-decoration:none!important;min-height:40px;padding:8px 12px!important;font-size:13px!important}
+  .food-header .food-contact{order:2!important;min-height:40px;padding:8px 12px!important;font-size:13px!important}
+}
+
+/* 2026-12-06 네 사이트 통일: 교행e 사이트 바로가기 = 본예산 길라잡이와 같은 카드(그림·이름·한 줄 설명) */
+section.gy-sites>div{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:10px!important}
+section.gy-sites a{position:relative;display:grid!important;grid-template-columns:40px minmax(0,1fr) auto!important;align-items:center;gap:10px!important;min-height:72px;padding:10px 12px!important;border:1px solid #dde5ee!important;border-radius:10px!important;background:#fff!important;color:inherit!important;text-decoration:none!important;box-shadow:none!important;transition:border-color .16s ease,box-shadow .16s ease}
+section.gy-sites a:hover,section.gy-sites a:focus-visible{border-color:#2f6fb3!important;box-shadow:0 4px 12px #13243a13!important}
+section.gy-sites .site-icon{display:block;width:40px;height:40px;visibility:visible!important}
+section.gy-sites .site-copy{display:grid!important;gap:2px;min-width:0;line-height:1.4;visibility:visible!important}
+section.gy-sites .site-copy strong{color:#1e3a5f;font-size:15px;font-weight:700;overflow-wrap:anywhere}
+section.gy-sites .site-copy small{color:#63758c;font-size:13px;font-weight:400}
+section.gy-sites .site-arrow{color:#63758c;font-size:13px;visibility:visible!important}
+@media (max-width:760px){
+  section.gy-sites>div{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:8px!important}
+  section.gy-sites a{grid-template-columns:30px minmax(0,1fr)!important;gap:7px!important;min-height:76px;padding:9px 15px 9px 8px!important}
+  section.gy-sites .site-icon{width:30px;height:30px}
+  section.gy-sites .site-copy strong{font-size:13px}
+  section.gy-sites .site-copy small{font-size:12px}
+  section.gy-sites .site-arrow{position:absolute;top:6px;right:6px;font-size:11px}
+}
+@media print{section.gy-sites{display:none!important}}
+
+/* 2026-12-06 화면을 바꿀 때 제목으로 이동하면서 생기는 파란 네모 테두리 숨김 (제목은 눌러 쓰는 곳이 아님) */
+h1[tabindex="-1"]:focus{outline:none!important;box-shadow:none!important}
+/* 2026-12-06 네 사이트 통일: 첫 화면 큰 버튼 = 둥근 버튼 두 개(시작 + 사용 방법), 길라잡이·법인회계와 같은 모양 */
+.food-hero .food-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.food-hero .food-actions .btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px!important;border-radius:100px!important;font-size:14px;font-weight:700;text-decoration:none}
+.food-hero .food-actions .food-howto-link{background:#fff!important;border:1px solid #dde5ee!important;color:#13243a!important}
+.food-hero .food-actions .food-howto-link:hover{box-shadow:0 0 0 3px #e9f2fc;background:#fff!important}
