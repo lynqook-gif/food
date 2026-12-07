@@ -5,7 +5,7 @@
   const settings = document.querySelector('.side');
   const credit = document.querySelector('.credit');
   const finder = get('find');
-  const contact = credit.querySelector('a').href;
+  const contact = 'https://open.kakao.com/o/g4Tap2Ri'; // 2026-12-07 문의는 위 문의·건의 하나만(아래 크레딧은 제작자만)
 
   document.body.insertAdjacentHTML('afterbegin', `
     <header class="food-header">
